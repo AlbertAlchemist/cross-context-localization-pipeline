@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+tests/__pycache__/
+.pytest_cache/
+outputs/
+uploads/
+*.log
+*.pyc
+naisthandbook.pdf
